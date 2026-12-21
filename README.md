@@ -26,12 +26,12 @@
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;**_My working tools..._**
 
 ```
-Frontend      Vue · TypeScript · Tailwind
-Backend       Laravel · PHP
-Databases     MySQL/MariaDB · SQLite
-AI Tooling    MCP Servers · OpenCode
-Terminal      Bash · LazyVim · Tmux
-Cloud         Dokploy · n8n
+Frontend      React · Preact · TypeScript · Astro · GSAP
+Backend       Laravel · Rust · Go
+Databases     MySQL/MariaDB · SQLite · PostgreSQL
+AI Tooling    GentleShell · Engram · MCP Servers · OpenCode
+Terminal      Bash · LazyVim · Herdr
+OS            NixOS (GNU/Linux)
 ```
 
 <br>
