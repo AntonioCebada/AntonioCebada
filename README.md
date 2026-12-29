@@ -20,18 +20,18 @@
 ✔ Me enfoco principalmente en el lado del **servidor**, deploy y cloud services.<br>
 ✔ He desarrollado sitios web que automatizan procesos incrementando eficiencia, reduciendo coste y mejorando la UX.<br>
 ✔ Planeo, diseño y hasta entonces tiro código.<br>
-✔ Uso Spec Driven Development (**SDD**) como metodologia de desarrollo.<br>
-✔ Mi entorno de desarrollo es 100% linux.<br><br>
+✔ Uso Organic Driven Development (**ODD**) como metodologia de desarrollo.<br>
+✔ Desarrollo en GNU/Linux.<br><br>
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;**_My working tools..._**
 
 ```
 Frontend      React · Preact · TypeScript · Astro · GSAP
 Backend       Laravel · Rust · Go
-Databases     MySQL/MariaDB · SQLite · PostgreSQL
+Cloud         Docker · Dokploy · S3
 AI Tooling    GentleShell · Engram · MCP Servers · OpenCode
 Terminal      Bash · LazyVim · Herdr
-OS            NixOS (GNU/Linux)
+OS            NixOS
 ```
 
 <br>
