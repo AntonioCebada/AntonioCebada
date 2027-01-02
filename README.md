@@ -17,6 +17,7 @@
 ✔ Sólido manejo de sistemas GNU/Linux y workflows centrados en la terminal.<br>
 ✔ Diseño e implementación de sistemas basados en arquitecturas monolíticas y de microservicios.<br>
 ✔ Construcción de interfaces y aplicaciones bajo patrones de diseño MVC y arquitecturas SPA.<br>
+✔ Conocimiento en la nube y en la cultura DevOps.
 ✔ Despliegue de servicios en contenedores Docker, gestionados con Dokploy y protegidos mediante redes Zero Trust con Cloudflare Tunnels.<br>
 ✔ Implementación de soluciones mediante automatización de procesos con IA.<br>
 ✔ Experiencia con LLMs, agentes de IA, servidores MCP y memoria persistente.<br>
