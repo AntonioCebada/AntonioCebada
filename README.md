@@ -14,12 +14,12 @@
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;**_About my experience ...._**
 
-✔ Sólido manejo de sistemas GNU/Linux y workflows centrados en la terminal.
-✔ Diseño e implementación de sistemas basados en arquitecturas monolíticas y de microservicios.
-✔ Construcción de interfaces y aplicaciones bajo patrones de diseño MVC y arquitecturas SPA.
-✔ Despliegue de servicios en contenedores Docker, gestionados con Dokploy y protegidos mediante redes Zero Trust con Cloudflare Tunnels.
-✔ Implementación de soluciones mediante automatización de procesos con IA.
-✔ Experiencia con LLMs, agentes de IA, servidores MCP y memoria persistente.
+✔ Sólido manejo de sistemas GNU/Linux y workflows centrados en la terminal.<br>
+✔ Diseño e implementación de sistemas basados en arquitecturas monolíticas y de microservicios.<br>
+✔ Construcción de interfaces y aplicaciones bajo patrones de diseño MVC y arquitecturas SPA.<br>
+✔ Despliegue de servicios en contenedores Docker, gestionados con Dokploy y protegidos mediante redes Zero Trust con Cloudflare Tunnels.<br>
+✔ Implementación de soluciones mediante automatización de procesos con IA.<br>
+✔ Experiencia con LLMs, agentes de IA, servidores MCP y memoria persistente.<br>
 ✔ Gestión de entornos de desarrollo y paquetes con Nix y Nix Flakes.<br><br>
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;**_My working tools..._**
